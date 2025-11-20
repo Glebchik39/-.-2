@@ -19,3 +19,8 @@ void Figure::ShowArea() const
 {
     cout << "Value is undefined" << endl;
 }
+
+void Figure::ShowLenght() const
+{
+    cout << "Value is undefined" << endl;
+}
